@@ -1,10 +1,23 @@
+:root{
+    --branco-letra: #FFFFFF;
+    --vermelho-escuro:#BD081C;
+    --vermelho-claro: #FFC8AE;
+    --verde-escuro: #598527;
+    --verde-claro: #E0FFA8;
+    --cinza-escuro: #464646;
+    --cinza-claro: #DDDDDD;
+    --azul-escuro: #0F62A4;
+    --azul-claro: #CCFFFF;
+    }
+
 *{
-    margin: 20px auto;
+    margin: auto;
+    margin-top: 50px;
 }
 
 header{
-    background-color: #FFC8AE;
-    border: 3px solid #BD081C;
+    background-color: var(--vermelho-claro);
+    border: 3px solid var(--vermelho-escuro);
     width: 1264px;
     height: 224px;
 }
@@ -18,51 +31,70 @@ nav{
 }
 
 main{
-    background-color: #FFC8AE;
-    border: 3px solid #BD081C;
+    background-color: var(--vermelho-claro);
+    border: 3px solid var(--vermelho-escuro);
     width: 1264px; 
     height: 679px;
     display: flex;
 }
 
 article{
-    background-color: #DDDDDD;
-    border: 3px solid #464646;
+    background-color: var(--cinza-claro);
+    border: 3px solid var(--cinza-escuro);
     width: 980px;
     height: 561px;
 }
 
 section{
-    background-color: #CCFFFF;
-    border: 3px solid #0F62A4;
+    background-color: var(--azul-claro);
+    border: 3px solid var(--azul-escuro);
     width: 889px;
     height: 122px;
 }
 
 aside{
     
-    background-color: #DDDDDD;
-    border: 3px solid #464646;
+    background-color: var(--cinza-claro);
+    border: 3px solid var(--cinza-escuro);
     width: 165px;
     height: 561px;
 }
 
 footer{
-    background-color: #FFC8AE;
-    border: 3px solid #BD081C;
+    background-color: var(--vermelho-claro);
+    border: 3px solid var(--vermelho-escuro);
     width: 1264px;
     height: 224px;
 }
 
-header > p{
-    background-color: #BD081C;
-    color: #fff;
-    width: 140px;
-    height: 38px;
-    font-size: 23.8px;
-    font-family:  sans-serif;
+p{
+    width: 120px;
+    padding: 6px auto;
     text-align: center;
-    margin-top: -3px;
-    margin-left: -3px;
+    color: var(--branco-letra);
+    font-family: sans-serif;
+    font-size: 20px;
+    margin: 0;
+    position: absolute;
 
+}
+
+header > p, main > p, footer > p{
+    background-color: var(--vermelho-escuro);
+}
+
+nav > p{
+    background-color: var(--verde-escuro);
+}
+
+article > p{
+    background-color: var(--cinza-escuro);
+}
+
+section > p{
+    background-color: var(--azul-escuro);
+}
+
+aside > p{
+    background-color: var(--cinza-escuro);
 }
